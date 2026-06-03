@@ -1,0 +1,18 @@
+# Local backups — the original WordPress export and wp-*.php files.
+# wp-config.php can contain database passwords / secret keys, so this folder
+# is NEVER committed or deployed.
+_wp-backup/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Dependencies (none required — this is a static site)
+node_modules/
+
+# Vercel
+.vercel
+
+# gstack session/analytics
+.gstack/
